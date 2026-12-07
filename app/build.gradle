@@ -9,7 +9,7 @@ android {
 
     defaultConfig {
         applicationId 'com.povidalo.powerbutton'
-        minSdk 35
+        minSdk 34
         targetSdk 36
         versionCode 1
         versionName '1.0'

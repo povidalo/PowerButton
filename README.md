@@ -1,106 +1,86 @@
-<h1 align="center">Power Button</h1>
-
 <p align="center">
-  A tiny Android app that adds a big, easy-to-reach <b>power button</b> — and a <b>Quick Settings tile</b> — so you can lock your screen with a single tap.
+  <b>🇷🇺 Русский</b> · <a href="README.en.md">🇬🇧 English</a>
 </p>
 
+# Power Button
+
+Power Button — небольшая Android-утилита без сторонних зависимостей, которая блокирует экран по нажатию большой кнопки в приложении и по плитке в «Быстрых настройках». Она сделана для телефона, у которого сломалась аппаратная кнопка питания: чтобы заблокировать экран, физическая кнопка больше не нужна.
+
 <p align="center">
-  <img alt="Platform" src="https://img.shields.io/badge/platform-Android%2015%2B-3DDC84?logo=android&logoColor=white">
+  <img alt="minSdk" src="https://img.shields.io/badge/minSdk-34-blue">
   <img alt="Language" src="https://img.shields.io/badge/language-Kotlin-7F52FF?logo=kotlin&logoColor=white">
-  <img alt="minSdk" src="https://img.shields.io/badge/minSdk-35-blue">
   <img alt="Dependencies" src="https://img.shields.io/badge/dependencies-none-success">
 </p>
 
 <p align="center">
-  <img src="screenshots/main.png" width="30%" alt="Main screen">
-  <img src="screenshots/setup-guide.png" width="30%" alt="One-time setup guide">
-  <img src="screenshots/quick-settings.png" width="30%" alt="Power tile in Quick Settings">
+  <img src="screenshots/main.png" width="30%" alt="Главный экран">
+  <img src="screenshots/setup-guide.png" width="30%" alt="Мастер настройки">
+  <img src="screenshots/quick-settings.png" width="30%" alt="Плитка Power в «Быстрых настройках»">
 </p>
 
-## Why
+## Что умеет
 
-Phones keep getting bigger and physical power buttons keep getting harder to reach — and when one breaks, locking the screen becomes a daily annoyance. **Power Button** puts a large, always-available replacement inside Android itself: one big button in the app and one **Power** tile in Quick Settings.
+- **Кнопка блокировки на экране** — большая кнопка, нарисованная на канвасе, с коротким тактильным откликом. Одно нажатие — экран заблокирован.
+- **Плитка в «Быстрых настройках»** — плитка *Power*, чтобы блокировать экран прямо из шторки.
+- **Мастер первичной настройки** — по шагам помогает включить службу спец. возможностей, включая шаг «разрешить ограниченные настройки», который требуют некоторые прошивки производителей.
+- **Поддержание работы** — необязательное тихое постоянное уведомление и быстрые переходы к настройкам оптимизации батареи, фоновой активности и автозапуска, которыми производители «убивают» фоновые службы.
+- **Без чтения экрана** — служба спец. возможностей выполняет одно глобальное действие. Она объявляет `canRetrieveWindowContent="false"` и не получает событий доступности.
 
-It is a single-module app with **no third-party dependencies** (pure Android framework + Kotlin), built to be small, readable and easy to audit.
+## Требования
 
-## Features
+- **Android 14 (API 34) или новее.** Блокировка экрана использует действие доступности `GLOBAL_ACTION_LOCK_SCREEN`; плитка «Быстрых настроек» и тип фоновой службы `specialUse`, которые здесь применяются, тоже требуют API 34 — поэтому `minSdk` равен 34.
+- В приложении **нет сторонних зависимостей** — только Android framework и Kotlin.
 
-- **Big on-screen power button** — a custom-drawn button with a subtle glow and haptic feedback. One tap locks the screen.
-- **Quick Settings tile** — the *Power* tile lives in the notification shade, so locking is always one swipe away.
-- **Guided one-time setup** — the app walks you through enabling the Accessibility service, including the "allow restricted settings" step some OEM builds require.
-- **Keep it running** — an optional silent, ongoing notification makes the service harder to kill, plus one-tap shortcuts to battery-optimization, background-activity and auto-launch settings.
-- **No screen reading** — the Accessibility service is used only to perform a single global action; it declares `canRetrieveWindowContent="false"` and never inspects what is on screen.
+## Первый запуск
 
-### The Quick Settings tile
+1. Установите и откройте приложение.
+2. При первом запуске нажмите **Мастер настройки** (или саму кнопку), чтобы открыть первичную настройку.
+3. Нажмите **Открыть настройки спец. возможностей**, затем перейдите в **Настройки → Специальные возможности → Скачанные приложения → Power Button** и включите службу.
+   - Если переключатель неактивен, откройте **О приложении → ⋮ → Разрешить ограниченные настройки** и попробуйте снова.
+4. Вернитесь в приложение — статус станет зелёным, и кнопка заработает. Приложение предложит добавить плитку **Power** в «Быстрые настройки».
 
-<p align="center">
-  <img src="screenshots/power-tile.png" width="280" alt="Power Quick Settings tile">
-</p>
+После настройки:
 
-## Requirements
+- Нажмите большую кнопку, чтобы заблокировать экран.
+- Нажмите плитку **Power** в «Быстрых настройках», чтобы блокировать экран из любого места.
 
-- **Android 15 (API 35) or newer.** The lock-screen global action used here is only available on modern Android, so `minSdk` is pinned to 35.
-- To build: **JDK 17+** and the **Android SDK (compile SDK 36)**.
-
-## Getting started
-
-1. Install and open the app.
-2. On first launch, tap **Setup guide** (or the button itself) to open the one-time setup.
-3. Tap **Open accessibility settings**, then go to **Settings → Accessibility → Downloaded apps → Power Button** and turn the service on.
-   - If the toggle is greyed out, open **App info → ⋮ → Allow restricted settings**, then try again.
-4. Return to the app — the status turns green and the big button starts working. The app will offer to add the **Power** tile to Quick Settings.
-
-Once set up:
-
-- Tap the big button to lock the screen.
-- Tap the **Power** tile in Quick Settings to lock from anywhere.
-
-## Build from source
+## Сборка
 
 ```bash
-# Build a debug APK
-./gradlew assembleDebug
-
-# Or install directly onto a connected device / emulator
-./gradlew installDebug
+./gradlew assembleDebug   # собрать debug-APK
+./gradlew installDebug    # собрать и установить на подключённое устройство/эмулятор
 ```
 
-The APK is written to `app/build/outputs/apk/debug/app-debug.apk`, for example:
+Готовый APK: `app/build/outputs/apk/debug/app-debug.apk`.
 
-```bash
-adb install -r app/build/outputs/apk/debug/app-debug.apk
-```
+## Как это работает
 
-## How it works
+Android не даёт обычным приложениям публичного API для блокировки экрана. Поддерживаемый путь — **служба специальных возможностей**: `PowerAccessibilityService` выполняет глобальное действие `GLOBAL_ACTION_LOCK_SCREEN` при нажатии кнопки или плитки и `GLOBAL_ACTION_RECENTS` для одной из подсказок «поддержания работы». Служба объявляет `canRetrieveWindowContent="false"` и не обрабатывает события — она лишь хранит возможность заблокировать экран.
 
-Android does not expose a public "lock the screen" API to normal apps. The supported route is an **Accessibility service**: `PowerAccessibilityService` performs the `GLOBAL_ACTION_LOCK_SCREEN` global action when the button or tile is used. `GLOBAL_ACTION_RECENTS` is also used by one of the "keep it running" tips.
+## Разрешения
 
-The Accessibility service declares `canRetrieveWindowContent="false"` and receives no events — it only holds the capability to lock the screen.
-
-## Permissions
-
-| Permission | Why |
+| Разрешение | Зачем |
 | --- | --- |
-| `BIND_ACCESSIBILITY_SERVICE` | Lets the service lock the screen via a global action. |
-| `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_SPECIAL_USE` | Keeps the accessibility service alive with an optional ongoing notification. |
-| `POST_NOTIFICATIONS` | Shows that optional ongoing notification (Android 13+). |
-| `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` | Lets the app offer to exempt itself from battery optimization so it keeps working. |
+| `BIND_ACCESSIBILITY_SERVICE` | Позволяет службе выполнять глобальное действие блокировки экрана. |
+| `FOREGROUND_SERVICE`, `FOREGROUND_SERVICE_SPECIAL_USE` | Поддерживают работу службы спец. возможностей с необязательным постоянным уведомлением. |
+| `POST_NOTIFICATIONS` | Показывает это необязательное постоянное уведомление. |
+| `REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` | Позволяет приложению предложить исключить себя из оптимизации батареи, чтобы оно продолжало работать. |
 
-## Project structure
+## Структура проекта
 
-| File | Responsibility |
+| Файл | Отвечает за |
 | --- | --- |
-| `MainActivity.kt` | Main screen, status, setup guide and "keep it running" dialogs. |
-| `PowerButtonView.kt` | The custom-drawn power button. |
-| `PowerAccessibilityService.kt` | Performs lock/recents and (optionally) promotes itself to the foreground. |
-| `PowerTileService.kt` | The Quick Settings tile. |
-| `TileLongPressActivity.kt` | Locks the screen when the tile is long-pressed. |
-| `AccessibilityHelper.kt` | Checks whether the accessibility service is enabled. |
-| `ServiceSettings.kt` | Persists the "ongoing notification" preference. |
-| `DeviceSettings.kt` | Resolves OEM settings screens (ColorOS / OPPO / OnePlus / realme). |
+| `MainActivity.kt` | Главный экран, статус, мастер настройки и диалоги «поддержания работы». |
+| `PowerButtonView.kt` | Кнопку блокировки, нарисованную на канвасе. |
+| `PowerAccessibilityService.kt` | Блокировку экрана, открытие «недавних» и (необязательно) перевод себя в фореграунд. |
+| `PowerTileService.kt` | Плитку в «Быстрых настройках». |
+| `TileLongPressActivity.kt` | Блокировку экрана при долгом нажатии на плитку. |
+| `AccessibilityHelper.kt` | Проверку, включена ли служба спец. возможностей. |
+| `ServiceSettings.kt` | Хранение настройки «постоянное уведомление». |
+| `DeviceSettings.kt` | Переходы к настройкам производителей (ColorOS / OPPO / OnePlus / realme). |
 
-## Notes & limitations
+## Заметки и ограничения
 
-- **Accessibility warning.** Android shows a warning whenever an app uses an Accessibility service. Power Button only uses it to lock the screen and never reads screen content.
-- **OEM background restrictions.** On OPPO / OnePlus / realme / ColorOS devices, Android may switch the accessibility service off after the app is cleaned up. The in-app **Keep it running** section links to the relevant background-activity, auto-launch and battery settings.
-- **Not on Google Play.** This is a small sideload-only project; build it yourself or install the debug APK.
+- **Предупреждение о спец. возможностях.** Android показывает предупреждение для любого приложения со службой специальных возможностей. Power Button использует её только для блокировки экрана и не читает содержимое экрана.
+- **Ограничения фона у производителей.** На устройствах OPPO / OnePlus / realme / ColorOS система может выключать службу спец. возможностей после очистки приложения из памяти. Раздел **Поддержание работы** в приложении открывает нужные настройки фоновой активности, автозапуска и батареи.
+- **Только установка вручную.** Это небольшой личный проект, он не публикуется в Google Play.
