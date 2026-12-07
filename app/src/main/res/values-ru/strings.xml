@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Выкл.</string>
+    <string name="tap_to_lock">Нажмите, чтобы заблокировать</string>
+    <string name="set_up_to_lock">Настройте, чтобы блокировать</string>
+    <string name="lock_screen">Заблокировать экран</string>
+
+    <string name="status_active">Специальные возможности включены</string>
+    <string name="status_off">Специальные возможности выключены</string>
+    <string name="setup_guide">Мастер настройки</string>
+
+    <string name="accessibility_service_label">Выкл.</string>
+    <string name="accessibility_service_description">Позволяет приложению «Выкл.» и его плитке в «Быстрых настройках» блокировать экран. Содержимое экрана не читается.</string>
+
+    <string name="tile_label">Выкл.</string>
+
+    <string name="guide_title">Первичная настройка</string>
+    <string name="guide_intro">«Выкл.» использует службу специальных возможностей Android, чтобы блокировать экран. Содержимое экрана не читается.</string>
+    <string name="guide_step_1">Откройте Настройки → Специальные возможности → Скачанные приложения → Выкл.</string>
+    <string name="guide_step_2">Включите службу и подтвердите запрос.</string>
+    <string name="guide_step_3">Вернитесь сюда — статус станет зелёным.</string>
+    <string name="guide_restricted">Переключатель неактивен? Откройте О приложении → ⋮ → Разрешить ограниченные настройки и попробуйте снова.</string>
+    <string name="open_settings">Открыть настройки спец. возможностей</string>
+    <string name="open_app_info">О приложении</string>
+    <string name="later">Позже</string>
+
+    <string name="guide_done_title">Всё готово</string>
+    <string name="guide_done_body">Специальные возможности включены, поэтому большая кнопка — и плитка «Выкл.» — могут блокировать экран.</string>
+    <string name="guide_done_tile">Плитка «Выкл.» также есть в «Быстрых настройках», так что она всегда под рукой.</string>
+    <string name="got_it">Понятно</string>
+
+    <string name="tile_add_failed">Не удалось добавить плитку в «Быстрые настройки». Её можно добавить вручную в редакторе плиток.</string>
+    <string name="service_not_ready">Служба специальных возможностей ещё не готова. Повторите попытку чуть позже.</string>
+    <string name="lock_failed">Не удалось заблокировать экран.</string>
+    <string name="guide_restricted_title">Переключатель неактивен?</string>
+
+    <string name="keep_running_title">Поддержание работы</string>
+    <string name="keep_running_intro">На OnePlus и Oppo Android может отключать специальные возможности после очистки приложения из памяти. Включите эти пункты, чтобы служба оставалась подключённой.</string>
+    <string name="keepalive_toggle_title">Постоянное уведомление</string>
+    <string name="keepalive_toggle_desc">Показывает тихое уведомление, пока работает служба. Так службу сложнее остановить, но уведомление можно отключить.</string>
+    <string name="keep_running_background">Разрешить фоновую активность</string>
+    <string name="keep_running_background_desc">Откройте О приложении → Расход заряда, затем выберите «Разрешить фоновую активность».</string>
+    <string name="keep_running_background_desc_other">Откройте О приложении → Батарея, затем включите «Разрешить фоновую активность».</string>
+    <string name="keep_running_autolaunch">Разрешить автозапуск</string>
+    <string name="keep_running_autolaunch_desc">Откройте Настройки → Приложения → Автозапуск, затем включите «Выкл.».</string>
+    <string name="keep_running_autolaunch_desc_other">Разрешите «Выкл.» запускаться самостоятельно в фоне.</string>
+    <string name="keep_running_battery">Не оптимизировать батарею</string>
+    <string name="keep_running_battery_desc">Нажмите «Разрешить», чтобы Android перестал ограничивать «Выкл.» в фоне.</string>
+    <string name="keep_running_battery_allowed_desc">«Выкл.» уже исключён из оптимизации батареи. Нажмите, чтобы просмотреть.</string>
+    <string name="battery_allowed">Разрешено</string>
+    <string name="allow">Разрешить</string>
+    <string name="keep_running_recents">Закрепить «Выкл.» в недавних</string>
+    <string name="keep_running_recents_desc">Откройте недавние, нажмите и удерживайте карточку «Выкл.», затем нажмите «Закрепить».</string>
+    <string name="open_setting">Открыть</string>
+    <string name="show_recents">Показать</string>
+    <string name="recents_unavailable">Откройте недавние, нажмите и удерживайте карточку «Выкл.», затем нажмите «Закрепить». При необходимости сначала включите специальные возможности.</string>
+    <string name="setting_unavailable">Не удалось открыть эту страницу настроек.</string>
+
+    <string name="keepalive_channel">Фоновое состояние</string>
+    <string name="keepalive_channel_desc">Показывается, пока активна служба специальных возможностей.</string>
+    <string name="keepalive_title">«Выкл.» активен</string>
+    <string name="keepalive_text">Специальные возможности остаются включёнными, чтобы блокировка всегда работала.</string>
+</resources>
