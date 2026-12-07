@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Power Button</string>
+    <string name="tap_to_lock">Tap to lock</string>
+    <string name="set_up_to_lock">Set up to lock</string>
+    <string name="lock_screen">Lock screen</string>
+
+    <string name="status_active">Accessibility active</string>
+    <string name="status_off">Accessibility off</string>
+    <string name="setup_guide">Setup guide</string>
+
+    <string name="accessibility_service_label">Power Button</string>
+    <string name="accessibility_service_description">Lets the Power Button app and its Quick Settings tile lock the screen. It does not read screen content.</string>
+
+    <string name="tile_label">Power</string>
+
+    <string name="guide_title">One-time setup</string>
+    <string name="guide_intro">Power Button uses Android\'s Accessibility service to lock your screen. It does not read screen content.</string>
+    <string name="guide_step_1">Open Settings → Accessibility → Downloaded apps → Power Button.</string>
+    <string name="guide_step_2">Turn the service on and confirm the prompt.</string>
+    <string name="guide_step_3">Come back here — the status will turn green.</string>
+    <string name="guide_restricted">Toggle greyed out? Open App info → ⋮ → Allow restricted settings, then try again.</string>
+    <string name="open_settings">Open accessibility settings</string>
+    <string name="open_app_info">App info</string>
+    <string name="later">Later</string>
+
+    <string name="guide_done_title">You\'re all set</string>
+    <string name="guide_done_body">Accessibility is on, so the big button — and the Power tile — can lock your screen.</string>
+    <string name="guide_done_tile">The Power tile also lives in Quick Settings, so it\'s always one swipe away.</string>
+    <string name="got_it">Got it</string>
+
+    <string name="tile_add_failed">Couldn\'t add the Quick Settings tile. You can add it manually from the tile editor.</string>
+    <string name="service_not_ready">Accessibility service isn\'t ready yet. Try again in a moment.</string>
+    <string name="lock_failed">Couldn\'t lock the screen.</string>
+    <string name="guide_restricted_title">Toggle greyed out?</string>
+
+    <string name="keep_running_title">Keep it running</string>
+    <string name="keep_running_intro">On OnePlus and Oppo, Android can switch accessibility off after the app is cleaned up. Turn these on so it stays connected.</string>
+    <string name="keepalive_toggle_title">Ongoing notification</string>
+    <string name="keepalive_toggle_desc">Shows a silent notification while the service runs. It makes the service harder to kill, but you can switch it off.</string>
+    <string name="keep_running_background">Allow background activity</string>
+    <string name="keep_running_background_desc">Open App info → Battery usage, then choose Allow background activity.</string>
+    <string name="keep_running_background_desc_other">Open App info → Battery, then turn on Allow background activity.</string>
+    <string name="keep_running_autolaunch">Allow auto launch</string>
+    <string name="keep_running_autolaunch_desc">Open Settings → Apps → Auto launch, then turn on Power Button.</string>
+    <string name="keep_running_autolaunch_desc_other">Allow Power Button to start itself in the background.</string>
+    <string name="keep_running_battery">Don\'t optimise battery</string>
+    <string name="keep_running_battery_desc">Tap Allow so Android stops restricting Power Button in the background.</string>
+    <string name="keep_running_battery_allowed_desc">Power Button is already exempt from battery optimisation. Tap to review.</string>
+    <string name="battery_allowed">Allowed</string>
+    <string name="allow">Allow</string>
+    <string name="keep_running_recents">Lock Power Button in recents</string>
+    <string name="keep_running_recents_desc">Open recents, long-press the Power Button card, then tap Lock.</string>
+    <string name="open_setting">Open</string>
+    <string name="show_recents">Show</string>
+    <string name="recents_unavailable">Open recents, long-press the Power Button card, then tap Lock. Enable accessibility first if needed.</string>
+    <string name="setting_unavailable">Couldn\'t open that settings page.</string>
+
+    <string name="keepalive_channel">Background status</string>
+    <string name="keepalive_channel_desc">Shown while the accessibility service is active.</string>
+    <string name="keepalive_title">Power Button is active</string>
+    <string name="keepalive_text">Keeping accessibility on so locking always works.</string>
+</resources>
