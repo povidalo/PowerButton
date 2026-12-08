@@ -14,6 +14,9 @@
 
     <string name="tile_label">Power</string>
 
+    <string name="widget_label">Power</string>
+    <string name="widget_description">Lock the screen with one tap.</string>
+
     <string name="guide_title">One-time setup</string>
     <string name="guide_intro">Power Button uses Android\'s Accessibility service to lock your screen. It does not read screen content.</string>
     <string name="guide_step_1">Open Settings → Accessibility → Downloaded apps → Power Button.</string>

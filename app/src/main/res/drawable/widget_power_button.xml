@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Home-screen widget button, drawn to match PowerButtonView:
+    radial accent glow, dark disc, top-left highlight, outer + accent rings,
+    and the power glyph with the opening at the top.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Glow behind the disc -->
+    <path
+        android:pathData="M50,-2 A52,52 0 1 1 50,102 A52,52 0 1 1 50,-2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="50"
+                android:centerY="50"
+                android:gradientRadius="52"
+                android:startColor="#465B8CFF"
+                android:centerColor="#165B8CFF"
+                android:endColor="#005B8CFF" />
+        </aapt:attr>
+    </path>
+
+    <!-- Disc -->
+    <path
+        android:pathData="M50,9.5 A40.5,40.5 0 1 1 50,90.5 A40.5,40.5 0 1 1 50,9.5 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="50"
+                android:startY="9.5"
+                android:endX="50"
+                android:endY="90.5"
+                android:startColor="#1D2738"
+                android:endColor="#090D14" />
+        </aapt:attr>
+    </path>
+
+    <!-- Top-left highlight -->
+    <path
+        android:pathData="M35.8,-4.65 A36.45,36.45 0 1 1 35.8,68.25 A36.45,36.45 0 1 1 35.8,-4.65 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="35.8"
+                android:centerY="31.8"
+                android:gradientRadius="36.45"
+                android:startColor="#1FFFFFFF"
+                android:endColor="#00FFFFFF" />
+        </aapt:attr>
+    </path>
+
+    <!-- Outer ring -->
+    <path
+        android:pathData="M50,9.5 A40.5,40.5 0 1 1 50,90.5 A40.5,40.5 0 1 1 50,9.5 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#26324A"
+        android:strokeWidth="2.2" />
+
+    <!-- Accent ring -->
+    <path
+        android:pathData="M50,13.55 A36.45,36.45 0 1 1 50,86.45 A36.45,36.45 0 1 1 50,13.55 Z"
+        android:fillColor="#00000000"
+        android:strokeColor="#5A5B8CFF"
+        android:strokeWidth="1.6" />
+
+    <!-- Power glyph (arc with a top gap + stem) -->
+    <path
+        android:pathData="M56.09,40.25 A11.5,11.5 0 1 1 43.91,40.25 M50,32.2 L50,43.7"
+        android:fillColor="#00000000"
+        android:strokeColor="#A9C4FF"
+        android:strokeWidth="4.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

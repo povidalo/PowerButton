@@ -14,6 +14,9 @@
 
     <string name="tile_label">Выкл.</string>
 
+    <string name="widget_label">Выкл.</string>
+    <string name="widget_description">Блокирует экран одним касанием.</string>
+
     <string name="guide_title">Первичная настройка</string>
     <string name="guide_intro">«Выкл.» использует службу специальных возможностей Android, чтобы блокировать экран. Содержимое экрана не читается.</string>
     <string name="guide_step_1">Откройте Настройки → Специальные возможности → Скачанные приложения → Выкл.</string>

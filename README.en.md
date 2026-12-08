@@ -4,7 +4,7 @@
 
 # Power Button
 
-Power Button is a small, dependency-free Android utility that locks the screen from an on-screen button and a Quick Settings tile. It was written for a phone with a broken hardware power button: locking the screen no longer requires the physical button.
+Power Button is a small, dependency-free Android utility that locks the screen from an on-screen button, a Quick Settings tile, and a 1×1 home-screen widget. It was written for a phone with a broken hardware power button: locking the screen no longer requires the physical button.
 
 <p align="center">
   <img alt="minSdk" src="https://img.shields.io/badge/minSdk-34-blue">
@@ -15,13 +15,16 @@ Power Button is a small, dependency-free Android utility that locks the screen f
 <p align="center">
   <img src="screenshots/main.png" width="30%" alt="Main screen">
   <img src="screenshots/setup-guide.png" width="30%" alt="Setup guide">
+  <br>
   <img src="screenshots/quick-settings.png" width="30%" alt="Power tile in Quick Settings">
+  <img src="screenshots/widget.png" width="30%" alt="Power widget on the home screen">
 </p>
 
 ## What it does
 
 - **On-screen power button** — a large custom-drawn button with a short haptic tick. One tap locks the screen.
 - **Quick Settings tile** — a *Power* tile, so you can lock the screen from the notification shade.
+- **Home-screen widget** — a 1×1 *Power* widget with the same button design; one tap locks the screen right from the launcher.
 - **One-time setup guide** — walks through enabling the Accessibility service, including the "allow restricted settings" step that some OEM builds require.
 - **Keep it running** — an optional silent ongoing notification, plus one-tap shortcuts to the battery-optimisation, background-activity and auto-launch settings that OEMs use to kill background services.
 - **No screen reading** — the Accessibility service performs one global action only. It declares `canRetrieveWindowContent="false"` and receives no accessibility events.
@@ -43,6 +46,7 @@ Once set up:
 
 - Tap the big button to lock the screen.
 - Tap the **Power** tile in Quick Settings to lock from anywhere.
+- Long-press the launcher, add the **Power** widget, then tap it — it locks the screen too.
 
 ## Build
 
@@ -74,6 +78,7 @@ Android does not expose a public "lock the screen" API to ordinary apps. The sup
 | `PowerButtonView.kt` | The custom-drawn power button. |
 | `PowerAccessibilityService.kt` | Performs lock/recents and (optionally) promotes itself to the foreground. |
 | `PowerTileService.kt` | The Quick Settings tile. |
+| `PowerWidgetProvider.kt` | The 1×1 home-screen widget that locks the screen. |
 | `TileLongPressActivity.kt` | Locks the screen when the tile is long-pressed. |
 | `AccessibilityHelper.kt` | Checks whether the accessibility service is enabled. |
 | `ServiceSettings.kt` | Persists the "ongoing notification" preference. |
