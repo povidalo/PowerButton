@@ -41,6 +41,9 @@ class PowerAccessibilityService : AccessibilityService() {
 
     fun openRecents(): Boolean = performGlobalAction(GLOBAL_ACTION_RECENTS)
 
+    /** Shows the system power menu (power off, restart, screenshot, ...). */
+    fun showPowerMenu(): Boolean = performGlobalAction(GLOBAL_ACTION_POWER_DIALOG)
+
     /** Applies the user's current foreground-notification preference. */
     fun refreshForegroundState() {
         if (ServiceSettings.isForegroundEnabled(this)) {

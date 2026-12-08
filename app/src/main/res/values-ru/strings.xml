@@ -4,13 +4,14 @@
     <string name="tap_to_lock">Нажмите, чтобы заблокировать</string>
     <string name="set_up_to_lock">Настройте, чтобы блокировать</string>
     <string name="lock_screen">Заблокировать экран</string>
+    <string name="power_menu">Меню питания</string>
 
     <string name="status_active">Специальные возможности включены</string>
     <string name="status_off">Специальные возможности выключены</string>
     <string name="setup_guide">Мастер настройки</string>
 
     <string name="accessibility_service_label">Выкл.</string>
-    <string name="accessibility_service_description">Позволяет приложению «Выкл.» и его плитке в «Быстрых настройках» блокировать экран. Содержимое экрана не читается.</string>
+    <string name="accessibility_service_description">Позволяет приложению «Выкл.» и его плитке в «Быстрых настройках» блокировать экран и открывать меню питания. Содержимое экрана не читается.</string>
 
     <string name="tile_label">Выкл.</string>
 
@@ -28,7 +29,7 @@
     <string name="later">Позже</string>
 
     <string name="guide_done_title">Всё готово</string>
-    <string name="guide_done_body">Специальные возможности включены, поэтому большая кнопка — и плитка «Выкл.» — могут блокировать экран.</string>
+    <string name="guide_done_body">Специальные возможности включены, поэтому большая кнопка блокирует экран, а кнопка «Меню питания» открывает системное меню питания. При долгом нажатии на плитку «Выкл.» в «Быстрых настройках» открывается то же меню.</string>
     <string name="guide_done_tile">Плитка «Выкл.» также есть в «Быстрых настройках», так что она всегда под рукой.</string>
     <string name="got_it">Понятно</string>
 

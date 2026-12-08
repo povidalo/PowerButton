@@ -4,13 +4,14 @@
     <string name="tap_to_lock">Tap to lock</string>
     <string name="set_up_to_lock">Set up to lock</string>
     <string name="lock_screen">Lock screen</string>
+    <string name="power_menu">Power menu</string>
 
     <string name="status_active">Accessibility active</string>
     <string name="status_off">Accessibility off</string>
     <string name="setup_guide">Setup guide</string>
 
     <string name="accessibility_service_label">Power Button</string>
-    <string name="accessibility_service_description">Lets the Power Button app and its Quick Settings tile lock the screen. It does not read screen content.</string>
+    <string name="accessibility_service_description">Lets the Power Button app and its Quick Settings tile lock the screen and open the power menu. It does not read screen content.</string>
 
     <string name="tile_label">Power</string>
 
@@ -28,7 +29,7 @@
     <string name="later">Later</string>
 
     <string name="guide_done_title">You\'re all set</string>
-    <string name="guide_done_body">Accessibility is on, so the big button — and the Power tile — can lock your screen.</string>
+    <string name="guide_done_body">Accessibility is on, so the big button locks the screen and the Power menu button opens the system power menu. Long-press the Power tile in Quick Settings for the same power menu.</string>
     <string name="guide_done_tile">The Power tile also lives in Quick Settings, so it\'s always one swipe away.</string>
     <string name="got_it">Got it</string>
 

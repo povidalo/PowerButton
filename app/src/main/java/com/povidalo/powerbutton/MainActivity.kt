@@ -186,6 +186,21 @@ class MainActivity : Activity() {
             topMargin = dp(6)
         })
 
+        val powerMenuButton = actionButton(
+            text = getString(R.string.power_menu),
+            fill = Color.parseColor("#16203A"),
+            stroke = Color.parseColor("#2A3A5C"),
+            textColor = Color.parseColor("#A9C4FF")
+        ).apply {
+            setOnClickListener { onPowerMenuTapped() }
+        }
+        centerBox.addView(powerMenuButton, LinearLayout.LayoutParams(
+            ViewGroup.LayoutParams.WRAP_CONTENT,
+            ViewGroup.LayoutParams.WRAP_CONTENT
+        ).apply {
+            topMargin = dp(14)
+        })
+
         column.addView(centerBox, LinearLayout.LayoutParams(
             ViewGroup.LayoutParams.MATCH_PARENT,
             0,
@@ -677,6 +692,19 @@ class MainActivity : Activity() {
         if (!service.lockScreen()) {
             Toast.makeText(this, R.string.lock_failed, Toast.LENGTH_SHORT).show()
         }
+    }
+
+    private fun onPowerMenuTapped() {
+        if (!AccessibilityHelper.isEnabled(this)) {
+            showAccessibilityGuide()
+            return
+        }
+        val service = PowerAccessibilityService.instance
+        if (service == null) {
+            Toast.makeText(this, R.string.service_not_ready, Toast.LENGTH_SHORT).show()
+            return
+        }
+        service.showPowerMenu()
     }
 
     private fun showSetupGuide() {
